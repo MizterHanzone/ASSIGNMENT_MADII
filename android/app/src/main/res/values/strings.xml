@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">my_grocery</string>
+    <string name="facebook_app_id">3818572261769017</string>
+    <string name="fb_login_protocol_scheme">fb3818572261769017</string>
+    <string name="facebook_client_token">1b705c1ff9752dd25d24d9931a261f74</string>
+</resources>
+
+<!--<resources>-->
+<!--<string name="app_name">my_grocery</string>-->
+<!--<string name="facebook_app_id">YOUR_FACEBOOK_APP_ID</string>-->
+<!--<string name="facebook_client_token">YOUR_FACEBOOK_CLIENT_TOKEN</string>-->
+<!--<string name="fb_login_protocol_scheme">fbYOUR_FACEBOOK_APP_ID</string>-->
+<!--</resources>-->
